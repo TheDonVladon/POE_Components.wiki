@@ -18,11 +18,11 @@ POE_Components will work in any Path of Exile version unless some core changes i
 
 ## Features
 * AutoUpdater - download POE_Components once
-* Supports English and Russian languages.
-* Custom shortcut, which runs all scripts and shortcuts placed in POE_Components\Components\AutoHotkey\Scripts as well as game executable - no need to run scripts/tools manually.
-The shortcut is available in POE_Components\src\ folder as well.
+* Supports English and Russian languages
+* Custom shortcut, which runs all scripts and shortcuts placed in POE_Components\Components\AutoHotkey\Scripts as well as game executable - no need to run scripts/tools manually
+The shortcut is available in POE_Components\src\ folder as well
 * Chosen loot filters will be added to the game automatically - no need (but you can) in moving filter files to the appropriate folder
-* Loot-filter selection in the installer - no need (but you can) to select loot filter in-game if selected in the installer.
+* Loot-filter selection in the installer - no need (but you can) to select loot filter in-game if selected in the installer
 * Compatible with GGG and Steam clients.
 
 ## Components

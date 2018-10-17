@@ -14,9 +14,9 @@ Path of Exile AutoHotkey Macro.
 * TCP Disconnect for logging out. (Faster+Safer than Alt+F4 / Hitting the logout button)
 * Quick replying to whispers
 * Price check for unique/named items
-* Whisper alerts while you're tabbed out.
+* Whisper alerts while you're tabbed out
 * In-Game overlay that tracks your position in the ladder (Can be disabled)
-* Easily programmable hotkeys through pop-up gui (F10 default)
+* Easily programmable hotkeys through pop-up GUI (F10 default)
 * Quick functions for hideout/whois/invite
 * Auto-Patching when new features are implemented (Prompt asks for permission first)
 
@@ -36,7 +36,7 @@ Visit [Trade Macro WIKI](https://github.com/POE-TradeMacro/POE-TradeMacro/wiki) 
 
 # Neversink's loot filters
 
-Visit [Neversink's loot filters WIKI](https://github.com/NeverSinkDev/NeverSink-Filter/wiki) and [POE forum thread](https://www.pathofexile.com/forum/view-thread/1246208) for complete description.
+Visit [Neversink's loot filters WIKI](https://github.com/NeverSinkDev/NeverSink-Filter/wiki) and [POE forum thread](https://www.pathofexile.com/forum/view-thread/1246208) for a complete description.
 
 ### Note
 If you have selected to install loot filters via POE_Components it is not necessary to move filter files to the appropriate folder, POE_Components installer will do this automatically for all main filters.
@@ -46,6 +46,6 @@ If you have selected to install loot filters via POE_Components it is not necess
 # Path of Building (PoB)
 
 An offline build planner for Path of Exile.
-In short, Path of Building (PoB) is a tool used to plan your Path of Exile character builds in an easy and efficient way with ability to share not only your build's tree but also items and skill gem setups which better help people to share accurate information and plan builds together!
+In short, Path of Building (PoB) is a tool used to plan your Path of Exile character builds in an easy and efficient way with the ability to share not only your build's tree but also items and skill gem setups which better help people to share accurate information and plan builds together!
 
 Visit [Path of Building WIKI](https://github.com/Openarl/PathOfBuilding/wiki) for additional information.

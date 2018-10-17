@@ -1,7 +1,7 @@
 # AutoHotkey
 AutoHotkey это бесплатный, open-source скриптовой язык для Windows, который позволяет пользователям с легкостью создавать от легких до сложных скриптов для всяческих задач таких как: заполнитель форм, авто-кликер, макросы, и т.д.
 
-Посетите [AutoHotkey Website](https://autohotkey.com/) для дополнительной информации.
+Посетите [AutoHotkey Website](https://autohotkey.com/) для дополнительной информации или [русскоязычный форум](http://forum.script-coding.com/viewforum.php?id=13).
 
 ### Этот компонент необходим для запуска AutoHotkey скриптов таких, как Logout Macro или Trade Macro.
 

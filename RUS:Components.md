@@ -38,7 +38,7 @@ PoE TradeMacro это Autohotkey (AHK) скрипт, который предос
 
 Посетите [Neversink's loot filters WIKI](https://github.com/NeverSinkDev/NeverSink-Filter/wiki) и [пост на POE форуме](https://www.pathofexile.com/forum/view-thread/1246208) для полного описания.
 
-### Замечание
+### Примечание
 Если вы устанавливаете лут-фильтры через POE_Components, нет необходимости перемещать файлы фильтров в необходимую папку, установщик POE_Components сделает это автоматически для всех основных фильтров.
 
 ---

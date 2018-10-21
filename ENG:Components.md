@@ -49,3 +49,29 @@ An offline build planner for Path of Exile.
 In short, Path of Building (PoB) is a tool used to plan your Path of Exile character builds in an easy and efficient way with the ability to share not only your build's tree but also items and skill gem setups which better help people to share accurate information and plan builds together!
 
 Visit [Path of Building WIKI](https://github.com/Openarl/PathOfBuilding/wiki) for additional information.
+
+---
+
+# LabCompass
+
+An overlay aiming to improve the quality of life when running labyrinths in Path of Exile.
+
+### Features
+* Compass: While inside a lab, the overlay will display a live map of the current room showing the directions of contents and exits.
+* Planner: You can view the entire map of a lab before entering it. With it, you can plan the route you decide to run, and the compass will guide you through the lab by showing the exit you will be taking.
+* Timer: It starts when you open the labyrinth and stops when you kill Izaro. Currently does not guarantee to be consistent with the official ladder.
+* Puzzle Solver: A handy tool to solve 8-switch puzzles.
+
+### System Requirements
+* Windows 7/8/10.
+* OpenGL 2.1 or higher. Update your graphics card drivers if you experience display issues.
+
+Visit [LabCompass WIKI](https://github.com/yznpku/LabCompass/wiki) for additional information.
+
+---
+
+# MercuryTrade (requires Java)
+
+MercuryTrade is an overlay application for Path of Exile written in Java. Initially designed to facilitate trading interactions, today it's an immense platform that drastically improves user experience for the players. It went through countless design iterations and made by active Path of Exile players who use this tool themselves on a regular basis.
+
+Visit [MercuryTrade page](https://github.com/Exslims/MercuryTrade) for additional information.

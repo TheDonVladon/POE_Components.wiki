@@ -30,3 +30,5 @@ POE_Components будет работать на любой версии Path of 
 * Trade Macro
 * Neversink's loot filters
 * Path of Building
+* LabCompass
+* MercuryTrade

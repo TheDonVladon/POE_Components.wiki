@@ -31,3 +31,5 @@ The shortcut is available in POE_Components\src\ folder as well
 * Trade Macro
 * Neversink's loot filters
 * Path of Building
+* LabCompass
+* MercuryTrade

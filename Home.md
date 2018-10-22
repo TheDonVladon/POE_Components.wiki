@@ -34,4 +34,4 @@ The shortcut is available in POE_Components\src\ folder as well
 * LabCompass
 * MercuryTrade
 
-[Components overview](https://github.com/TheDonVladon/POE_Components/wiki/ENG:Components)
+[Components short description](https://github.com/TheDonVladon/POE_Components/wiki/ENG:Components)

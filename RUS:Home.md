@@ -32,3 +32,5 @@ POE_Components будет работать на любой версии Path of 
 * Path of Building
 * LabCompass
 * MercuryTrade
+
+[Краткое описание компонетов](https://github.com/TheDonVladon/POE_Components/wiki/RUS:Components)

@@ -33,3 +33,5 @@ The shortcut is available in POE_Components\src\ folder as well
 * Path of Building
 * LabCompass
 * MercuryTrade
+
+[Components overview](https://github.com/TheDonVladon/POE_Components/wiki/ENG:Components)
